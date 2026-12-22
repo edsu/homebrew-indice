@@ -6,23 +6,23 @@ class Indice < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/edsu/indice/releases/download/v0.8.1/indice-v0.8.1-aarch64-apple-darwin.tar.gz"
-      sha256 "0dffce1a7660fd9c8acf66dc41ecbab183aae2f0194113a36b86bb24446c7428"
+      url "https://github.com/edsu/indice/releases/download/v0.9.0/indice-v0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4437ffda0c0bfc4eebde4b8d08942e8d09ff41fe564ca577b6485c7fb2739965"
     end
     on_intel do
-      url "https://github.com/edsu/indice/releases/download/v0.8.1/indice-v0.8.1-x86_64-apple-darwin.tar.gz"
-      sha256 "f952a1dce32b18606bbb509059ffb9e27024628a8a2c0256f172dc0c0041f5f6"
+      url "https://github.com/edsu/indice/releases/download/v0.9.0/indice-v0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "65605da167c26a2429d49540d8900942a60547960a9bead1af3445a6d0afae65"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/edsu/indice/releases/download/v0.8.1/indice-v0.8.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0cd21f25c9f2f3311c59c861c80af9c400b72077d195d872c39894f54a957752"
+      url "https://github.com/edsu/indice/releases/download/v0.9.0/indice-v0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a673fe1448777e2f7ffc68ce207aad317d8a0f54bad640fdfa392d4392bf9a02"
     end
     on_intel do
-      url "https://github.com/edsu/indice/releases/download/v0.8.1/indice-v0.8.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "82661cddfb450825564a1b0c17fde0a39cc9b8a8cc4a19314db17a4acd2a621d"
+      url "https://github.com/edsu/indice/releases/download/v0.9.0/indice-v0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b379a239727de24496acf67ae416efcec3e1fc29725b076f12e6b5ef21e2bfa4"
     end
   end
 
